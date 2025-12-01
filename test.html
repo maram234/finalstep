@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FinalStep - Your Final Step to Academic Success</title>
+
+    <!-- Google Fonts + Material Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        
+        .how-it-works-page {
+            padding-top: 100px;
+            background: white;
+            min-height: 100vh;
+        }
+        
+        .how-it-works-page .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .how-it-works-page .text-center {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .how-it-works-page h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #050505;
+            margin-bottom: 16px;
+        }
+        
+        .how-it-works-page h1 + p {
+            font-size: 1.125rem;
+            color: #6b7280;
+            max-width: 680px;
+            margin: 0 auto;
+        }
+        
+        
+        .how-it-works-section {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(59, 130, 246, 0.05);
+            padding: 32px 40px;
+            margin-bottom: 32px;
+            transition: all 0.3s ease;
+            border: 1px solid #e5e7eb;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .how-it-works-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(to bottom, #3b82f6, #1d4ed8);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .how-it-works-section:hover::before {
+            opacity: 1;
+        }
+        
+        .how-it-works-section:hover {
+            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.1);
+            transform: translateY(-3px);
+            border-color: #dbeafe;
+        }
+        
+        .how-it-works-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 24px;
+        }
+        
+        .icon-wrapper {
+            width: 52px;
+            height: 52px;
+            background: linear-gradient(135deg, #eff6ff, #dbeafe);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.15);
+        }
+        
+        .icon-wrapper.blue { 
+            background: linear-gradient(135deg, #eff6ff, #dbeafe);
+        }
+        
+        .icon-wrapper.yellow { 
+            background: linear-gradient(135deg, #fffbeb, #fef3c7);
+            box-shadow: 0 4px 12px rgba(245, 158, 11, 0.15);
+        }
+        
+        .icon-wrapper.red { 
+            background: linear-gradient(135deg, #fee2e2, #fecaca);
+            box-shadow: 0 4px 12px rgba(239, 68, 68, 0.15);
+        }
+        
+        .icon-wrapper.green { 
+            background: linear-gradient(135deg, #f0fdf4, #dcfce7);
+            box-shadow: 0 4px 12px rgba(34, 197, 94, 0.15);
+        }
+        
+        .icon-wrapper .material-icons {
+            font-size: 28px;
+        }
+        
+        .icon-wrapper.blue .material-icons { 
+            color: #1d4ed8;
+            text-shadow: 0 2px 4px rgba(29, 78, 216, 0.2);
+        }
+        
+        .icon-wrapper.yellow .material-icons { 
+            color: #d97706;
+            text-shadow: 0 2px 4px rgba(217, 119, 6, 0.2);
+        }
+        
+        .icon-wrapper.red .material-icons { 
+            color: #dc2626;
+            text-shadow: 0 2px 4px rgba(220, 38, 38, 0.2);
+        }
+        
+        .icon-wrapper.green .material-icons { 
+            color: #16a34a;
+            text-shadow: 0 2px 4px rgba(22, 163, 74, 0.2);
+        }
+        
+        .how-it-works-content {
+            flex: 1;
+        }
+        
+        .how-it-works-section h2 {
+            font-size: 1.75rem;
+            font-weight: 600;
+            color: #070707;
+            margin-bottom: 12px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .how-it-works-section h2::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: linear-gradient(to right, #3b82f6, #1e40af);
+            border-radius: 2px;
+        }
+        
+        .how-it-works-section p {
+            color: #4b5563;
+            font-size: 1.05rem;
+        }
+        
+        .how-it-works-subtitle {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: #6b7280;
+            margin-bottom: 24px;
+            padding-left: 8px;
+            border-left: 3px solid #dbeafe;
+        }
+        
+        /* Quick Actions */
+        .quick-actions {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .action-card {
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 22px;
+            border: 1px solid #e5e7eb;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .action-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(to right, #3b82f6, #60a5fa);
+        }
+        
+        .action-card:hover {
+            transform: translateY(-4px);
+            border-color: #93c5fd;
+            box-shadow: 0 8px 25px rgba(59, 130, 246, 0.15);
+        }
+        
+        .action-icon {
+            width: 44px;
+            height: 44px;
+            background: linear-gradient(135deg, #3b82f6, #2563eb);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 16px;
+            box-shadow: 0 4px 8px rgba(59, 130, 246, 0.3);
+        }
+        
+        .action-icon .material-icons {
+            color: white;
+            font-size: 24px;
+        }
+        
+        .action-card:nth-child(2) .action-icon {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            box-shadow: 0 4px 8px rgba(245, 158, 11, 0.3);
+        }
+        
+        .action-card:nth-child(3) .action-icon {
+            background: linear-gradient(135deg, #22c55e, #16a34a);
+            box-shadow: 0 4px 8px rgba(34, 197, 94, 0.3);
+        }
+        
+        .action-card h4 {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: #1e40af;
+            margin-bottom: 10px;
+        }
+        
+        .action-card p {
+            font-size: 0.95rem;
+            color: #4b5563;
+            line-height: 1.6;
+        }
+        
+        .guide-summary {
+            background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+            border-radius: 10px;
+            padding: 18px 22px;
+            margin-top: 28px;
+            border: 1px solid #dbeafe;
+            position: relative;
+        }
+        
+        .guide-summary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(to bottom, #2563eb, #1d4ed8);
+            border-radius: 4px 0 0 4px;
+        }
+        
+        .guide-summary p {
+            color: #1e40af;
+            font-weight: 600;
+            font-size: 1.05rem;
+            margin-left: 8px;
+        }
+        
+        /* Responsive للصفحة الجديدة */
+        @media (max-width: 768px) {
+            .how-it-works-page {
+                padding: 80px 16px 40px;
+            }
+            
+            .how-it-works-page h1 {
+                font-size: 2.5rem;
+            }
+            
+            .how-it-works-section {
+                padding: 24px;
+            }
+            
+            .how-it-works-header {
+                flex-direction: column;
+                gap: 16px;
+            }
+            
+            .icon-wrapper {
+                width: 48px;
+                height: 48px;
+            }
+            
+            .icon-wrapper .material-icons {
+                font-size: 24px;
+            }
+            
+            .quick-actions {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .how-it-works-page h1 {
+                font-size: 2rem;
+            }
+            
+            .how-it-works-page h1 + p {
+                font-size: 1rem;
+            }
+            
+            .how-it-works-section h2 {
+                font-size: 1.5rem;
+            }
+            
+            .how-it-works-section {
+                padding: 20px;
+                margin-bottom: 24px;
+            }
+            
+            .action-card {
+                padding: 18px;
+            }
+            
+            .action-card h4 {
+                font-size: 1.05rem;
+            }
+            
+            .action-card p {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <span class="material-icons icon-large">school</span>
+                <a href="index.html" class="logo-text">FinalStep</a>
+            </div>
+
+            <div class="nav-links">
+                <a href="index.html#features">Features</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#contact">Contact</a>
+                <a href="/dashboard">Dashboard</a>
+                <a href="how-it-works.html" class="active">How It Works</a>
+            </div>
+
+            <button class="mobile-toggle">
+                <span class="material-icons">menu</span>
+            </button>
+        </div>
+
+        <div class="mobile-menu">
+            <a href="index.html#features">Features</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#contact">Contact</a>
+            <a href="/dashboard">Dashboard</a>
+            <a href="how-it-works.html" class="active">How It Works</a>
+            <a href="/login" class="mobile-login">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- How It Works Page -->
+    <main class="how-it-works-page">
+        <div class="container">
+            <div class="text-center">
+                <h1>How the System Works</h1>
+                <p>A simple guide to navigate our platform and maximize your productivity.</p>
+            </div>
+
+            <!-- Section 1: System Overview -->
+            <section class="how-it-works-section">
+                <div class="how-it-works-header">
+                    <div class="icon-wrapper blue">
+                        <span class="material-icons">dashboard</span>
+                    </div>
+                    <div class="how-it-works-content">
+                        <h2>System Overview</h2>
+                        <p>
+                            Once you log in, you'll be taken directly to the main dashboard. From here, you can easily
+                            access your account information, view all the projects you lead or contribute to, track
+                            completed tasks, and manage pending invitations.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2: Projects Page -->
+            <section class="how-it-works-section">
+                <div class="how-it-works-header">
+                    <div class="icon-wrapper yellow">
+                        <span class="material-icons">folder</span>
+                    </div>
+                    <div class="how-it-works-content">
+                        <h2>Projects Page</h2>
+                        <p class="how-it-works-subtitle">Here you can see all your projects - both those you lead and those you join.</p>
+                        
+                        <div class="quick-actions">
+                            <div class="action-card">
+                                <div class="action-icon">
+                                    <span class="material-icons">open_in_new</span>
+                                </div>
+                                <h4>View Details</h4>
+                                <p><strong>Click any project</strong> to see its full details</p>
+                            </div>
+
+                            <div class="action-card">
+                                <div class="action-icon">
+                                    <span class="material-icons">leaderboard</span>
+                                </div>
+                                <h4>Project Leader</h4>
+                                <p><strong>If you lead the project:</strong> Edit sections, invite team members, and save changes</p>
+                            </div>
+
+                            <div class="action-card">
+                                <div class="action-icon">
+                                    <span class="material-icons">task_alt</span>
+                                </div>
+                                <h4>Manage Projects</h4>
+                                <p><strong>For all projects:</strong> View progress, generate reports, or mark as complete</p>
+                            </div>
+                        </div>
+
+                        <div class="guide-summary">
+                            <p>Everything you need to manage your work, organized in one place.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 3: Invitations -->
+            <section class="how-it-works-section">
+                <div class="how-it-works-header">
+                    <div class="icon-wrapper red">
+                        <span class="material-icons">mail</span>
+                    </div>
+                    <div class="how-it-works-content">
+                        <h2>Invitations</h2>
+                        <p>
+                            On this page, you can review project invitations sent to you. Each invitation allows you to
+                            quickly accept or decline participation with a single click - making collaboration smooth and
+                            easy.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 4: Profile Page -->
+            <section class="how-it-works-section">
+                <div class="how-it-works-header">
+                    <div class="icon-wrapper green">
+                        <span class="material-icons">person</span>
+                    </div>
+                    <div class="how-it-works-content">
+                        <h2>Profile Page</h2>
+                        <p>
+                            Your profile keeps all your details neatly organized in one place.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <span class="material-icons icon-large">school</span>
+                <span>FinalStep</span>
+            </div>
+            <div class="footer-credits">
+                <a href="https://asportfolio-mu.vercel.app/" target="_blank" rel="noopener noreferrer">
+                    Abdelrhman Saeid - Maram Mohamed
+                </a>
+            </div>
+            <div class="footer-copy">
+                &copy; 2025 FinalStep. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-toggle').addEventListener('click', function() {
+            const mobileMenu = document.querySelector('.mobile-menu');
+            mobileMenu.style.display = mobileMenu.style.display === 'block' ? 'none' : 'block';
+        });
+    </script>
+</body>
+</html>

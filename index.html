@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FinalStep - Your Final Step to Academic Success</title>
+
+    <!-- Google Fonts + Material Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <span class="material-icons icon-large">school</span>
+                <a href="#" class="logo-text">FinalStep</a>
+            </div>
+
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="/dashboard">Dashboard</a>
+            </div>
+
+            <button class="mobile-toggle">
+                <span class="material-icons">menu</span>
+            </button>
+        </div>
+
+        <div class="mobile-menu">
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <a href="/dashboard">Dashboard</a>
+            <a href="/login" class="mobile-login">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-wrapper">
+
+            <div class="hero-content">
+                <h1><span>Your Project. Your Team. Your Success</span><br />All in One Place.</h1>
+
+                <p>
+                    With FinalStep, students can confidently organize tasks, collaborate seamlessly,
+                    and bring their projects to life using a powerful and intuitive management platform.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="/login" class="btn-primary">
+                        Get Started
+                        <span class="material-icons">arrow_right_alt</span>
+                    </a>
+                    <a href="#features" class="btn-secondary">Learn More</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="fin.jpg" alt="Students collaborating on a project">
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Features -->
+    <section id="features" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose FinalStep?</h2>
+                <p>Nothing can stop you. With FinalStep, managing your projects is easier than ever. Focus on creativity
+                    and keep every detail under control.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><span class="material-icons">timeline</span></div>
+                    <h3>Step-by-Step Project Completion</h3>
+                    <p>Every stage, every step, every task—clear and defined. No confusion, everything under control.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><span class="material-icons">groups</span></div>
+                    <h3>Seamless Team Collaboration</h3>
+                    <p>Add your team members and work together in real-time. Updates and communication happen instantly,
+                        as if you’re in the same room.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><span class="material-icons">check_circle</span></div>
+                    <h3>Smart and Easy Task Tracking</h3>
+                    <p>Assign tasks and monitor progress effortlessly. Everything is displayed on a clear and
+                        user-friendly dashboard.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><span class="material-icons">verified_user</span></div>
+                    <h3>Organized Roles and Permissions</h3>
+                    <p>Define each member’s role clearly: Leader, Assistant, Member. Everyone knows their
+                        responsibilities, keeping the project running smoothly.</p>
+                </div>
+            </div>
+
+
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container cta-content">
+            <h2>Your Success Story Starts Here!</h2>
+            <p>Collaborate, organize, and achieve more with FinalStep's powerful platform
+            </p>
+            <a href="/dashboard" class="btn-white">
+                Start Your Project Today
+                <span class="material-icons">arrow_right_alt</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>About FinalStep </h2>
+                <p>The right tools for students, educators, and teams to collaborate effectively and achieve shared success.</p>
+            </div>
+            <div class="about-content">
+                <p class="about-text">
+                    FinalStep is a dedicated platform designed to simplify project management. Built by students for
+                    students, we understand the challenges of coordinating teams, meeting deadlines, and organizing
+                    tasks. Our mission is to provide intuitive tools that help you focus on your project’s success.
+                </p>
+                <div class="about-icon">
+                    <span class="material-icons icon-huge">school</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+        <div class="container contact-container">
+            <div class="section-header">
+                <h2>Get in Touch</h2>
+                <p>We'd love to hear your feedback or answer any questions</p>
+            </div>
+
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required placeholder="Enter your email" />
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" rows="5" required placeholder="Write your message here..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+<footer class="footer">
+    <div class="container footer-content">
+        <div class="footer-logo">
+            <span class="material-icons icon-large">school</span>
+            <span>FinalStep</span>
+        </div>
+        <div class="footer-credits">
+            <a href="https://asportfolio-mu.vercel.app/" target="_blank" rel="noopener noreferrer">
+                Abdelrhman Saeid - Maram Mohamed
+            </a>
+        </div>
+        <div class="footer-copy">
+            &copy; 2025 FinalStep. All rights reserved.
+        </div>
+    </div>
+</footer>
